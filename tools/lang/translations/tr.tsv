@@ -1,0 +1,38 @@
+key	tr
+number_group	.
+plan_dry_run	Kuru çalışma: bir geçişin yapacağı şey budur.
+plan_live	Bu geçiş uygulanıyor.
+plan_header	Lonca {guild}: {members} üyeden {online} tanesi çevrimiçi.
+plan_header_unnamed	Lonca: {members} üyeden {online} tanesi çevrimiçi.
+plan_offline	{count} üye çevrimdışı ve onlara hiçbir şey yazılmaz: {names}.
+plan_skipped_small	Hiçbir şey paylaşılmıyor: çevrimiçi {online} üye, minimumGuildSize değerinin altında.
+plan_skipped_nothing	Hiçbir şey paylaşılmıyor: teknoloji, seviye ve deneyimin tamamı kapalı.
+plan_member	{name} (seviye {level}): {summary}
+plan_member_nothing	verilecek bir şey yok
+plan_exp_catch_up	{level}. seviyeye ulaşmak için {amount} deneyim
+plan_exp_share_mirror	diğerlerinin kazandığından paylaşılan {amount} deneyim
+plan_exp_share_split	ortak havuzdan {amount} deneyim
+plan_exp_capped_pass	maxExpPerPass tarafından {amount} ile sınırlandı
+plan_exp_capped_ceiling	seviye 100 tavanı tarafından {amount} ile sınırlandı
+plan_tech	{count} teknoloji açılışı: {names}
+plan_tech_more	ve {count} tane daha
+plan_blocked	{name} şunları bekliyor: {summary}
+blocked_level	{technology} için seviye {level} gerekiyor
+blocked_prerequisite	{technology} için önce {other} gerekiyor
+blocked_tower_boss	{technology} için {boss} kule patronu gerekiyor; her üye onu kendisi yenmeli
+blocked_research	{technology} için {research} lonca laboratuvarı araştırması gerekiyor
+blocked_refused	{technology} şimdilik oyun tarafından reddediliyor, büyük olasılıkla teknoloji puanı yüzünden
+plan_totals	Bu geçiş: {members} üyeye {experience} deneyim ve {technology} teknoloji açılışı.
+plan_dry_run_footer	Yukarıdakilerin hiçbiri yazılmadı. Uygulanması için settings.lua içinde dryRun = "off" yapın.
+outcome_header	Gerçekte ne değişti:
+outcome_member	{name} şunu aldı: {summary}.
+outcome_experience	{amount} deneyim ve artık seviye {level}
+outcome_technology	{count} teknoloji açılışı: {names}
+outcome_none	Bu geçişte hiçbir şey yazılmadı.
+outcome_left	{name} loncadan ayrıldı. Aldıklarının hiçbiri geri alınmaz: oyun bir moda ne bir açılışı kaldırma ne de deneyim eksiltme yolu verir.
+outcome_refused_offline	{name} verilen şey kendisine ulaşmadan oyundan çıktı, bu yüzden ona hiçbir şey yazılmadı.
+outcome_refused_already_held	{name} zaten sahipti, bu yüzden hiçbir şey yazılmadı.
+outcome_refused_left	{name} artık lonca listesinde değil, bu yüzden ona hiçbir şey yazılmadı.
+outcome_refused_unreadable	{name} geri okunamadı, bu yüzden ona başka bir şey yazılmadı.
+outcome_axis_off_technology	Bir yazma doğrulanamadığı için teknoloji paylaşımı bu oturumun kalanında kapalı. Yukarıdaki satırları okuyun, sonra yeniden denemek için oyunu yeniden başlatın.
+outcome_axis_off_experience	Bir yazma doğrulanamadığı için deneyim ve seviye paylaşımı bu oturumun kalanında kapalı. Yukarıdaki satırları okuyun, sonra yeniden denemek için oyunu yeniden başlatın.

@@ -1,0 +1,38 @@
+key	ru
+number_group	 
+plan_dry_run	Пробный прогон: вот что сделал бы один проход.
+plan_live	Применение этого прохода.
+plan_header	Гильдия {guild}: в сети {online} из {members} участник(ов).
+plan_header_unnamed	Гильдия: в сети {online} из {members} участник(ов).
+plan_offline	{count} участник(ов) не в сети, им ничего не записывается: {names}.
+plan_skipped_small	Ничего не передаётся: {online} участник(ов) в сети, это меньше minimumGuildSize.
+plan_skipped_nothing	Ничего не передаётся: технологии, уровень и опыт полностью отключены.
+plan_member	{name} (уровень {level}): {summary}
+plan_member_nothing	нечего выдавать
+plan_exp_catch_up	{amount} опыта до уровня {level}
+plan_exp_share_mirror	{amount} опыта из того, что заработали остальные
+plan_exp_share_split	{amount} опыта из общего котла
+plan_exp_capped_pass	ограничено до {amount} параметром maxExpPerPass
+plan_exp_capped_ceiling	ограничено до {amount} потолком 100-го уровня
+plan_tech	открытых технологий: {count}: {names}
+plan_tech_more	и ещё {count}
+plan_blocked	{name} ждёт: {summary}
+blocked_level	{technology} требует {level}-й уровень
+blocked_prerequisite	{technology} требует сначала {other}
+blocked_tower_boss	{technology} требует босса башни {boss}, которого каждый участник должен победить сам
+blocked_research	{technology} требует исследования в лаборатории гильдии {research}
+blocked_refused	{technology} пока отклоняется игрой, скорее всего из-за очков технологий
+plan_totals	Этот проход: {experience} опыта и {technology} открытых технологий для {members} участник(ов).
+plan_dry_run_footer	Ничего из перечисленного не записано. Укажите dryRun = "off" в settings.lua, чтобы применить.
+outcome_header	Что изменилось на самом деле:
+outcome_member	{name} получил {summary}.
+outcome_experience	{amount} опыта, теперь у него уровень {level}
+outcome_technology	открытых технологий: {count}: {names}
+outcome_none	За этот проход ничего не записано.
+outcome_left	{name} покинул гильдию. Ничего из полученного не отбирается: игра не даёт моду никакой возможности убрать открытую технологию или отнять опыт.
+outcome_refused_offline	{name} вышел из игры до того, как выдача дошла до него, поэтому ему ничего не записано.
+outcome_refused_already_held	{name} уже это имел, поэтому ничего не записано.
+outcome_refused_left	{name} больше не в списке гильдии, поэтому ему ничего не записано.
+outcome_refused_unreadable	{name} не удалось перечитать, поэтому больше ему ничего не записано.
+outcome_axis_off_technology	Передача технологий выключена до конца этой сессии: запись не удалось подтвердить. Прочитайте строки выше, затем перезапустите игру, чтобы попробовать снова.
+outcome_axis_off_experience	Передача опыта и уровня выключена до конца этой сессии: запись не удалось подтвердить. Прочитайте строки выше, затем перезапустите игру, чтобы попробовать снова.

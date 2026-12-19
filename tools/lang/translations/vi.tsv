@@ -1,0 +1,38 @@
+key	vi
+number_group	.
+plan_dry_run	Chạy thử: đây là những gì một lượt xử lý sẽ làm.
+plan_live	Đang áp dụng lượt xử lý này.
+plan_header	Bang hội {guild}: {online} trong {members} thành viên đang trực tuyến.
+plan_header_unnamed	Bang hội: {online} trong {members} thành viên đang trực tuyến.
+plan_offline	{count} thành viên ngoại tuyến và không bao giờ bị ghi dữ liệu: {names}.
+plan_skipped_small	Không chia sẻ gì: {online} thành viên trực tuyến, ít hơn minimumGuildSize.
+plan_skipped_nothing	Không chia sẻ gì: công nghệ, cấp độ và kinh nghiệm đều đang tắt.
+plan_member	{name} (cấp {level}): {summary}
+plan_member_nothing	không có gì để trao
+plan_exp_catch_up	{amount} kinh nghiệm để đạt cấp {level}
+plan_exp_share_mirror	{amount} kinh nghiệm chia từ những gì người khác kiếm được
+plan_exp_share_split	{amount} kinh nghiệm từ phần góp chung
+plan_exp_capped_pass	bị giới hạn ở {amount} bởi maxExpPerPass
+plan_exp_capped_ceiling	bị giới hạn ở {amount} bởi trần cấp 100
+plan_tech	{count} công nghệ được mở: {names}
+plan_tech_more	và {count} nữa
+plan_blocked	{name} đang chờ: {summary}
+blocked_level	{technology} cần cấp {level}
+blocked_prerequisite	{technology} cần {other} trước
+blocked_tower_boss	{technology} cần trùm tháp {boss}, mà mỗi thành viên phải tự đánh bại
+blocked_research	{technology} cần nghiên cứu phòng thí nghiệm bang hội {research}
+blocked_refused	{technology} hiện bị trò chơi từ chối, nhiều khả năng là do điểm công nghệ
+plan_totals	Lượt này: {experience} kinh nghiệm và {technology} công nghệ được mở cho {members} thành viên.
+plan_dry_run_footer	Không có gì ở trên được ghi lại. Đặt dryRun = "off" trong settings.lua để áp dụng.
+outcome_header	Những gì thực sự đã thay đổi:
+outcome_member	{name} đã nhận {summary}.
+outcome_experience	{amount} kinh nghiệm, và hiện ở cấp {level}
+outcome_technology	{count} công nghệ được mở: {names}
+outcome_none	Lượt này không ghi gì cả.
+outcome_left	{name} đã rời bang hội. Không có gì đã nhận bị lấy lại: trò chơi không cho mod cách nào để gỡ một công nghệ đã mở hay trừ kinh nghiệm.
+outcome_refused_offline	{name} đã thoát trước khi phần trao đến nơi, nên không ghi gì cho anh ta.
+outcome_refused_already_held	{name} đã có sẵn rồi, nên không ghi gì cả.
+outcome_refused_left	{name} không còn trong danh sách bang hội, nên không ghi gì cho anh ta.
+outcome_refused_unreadable	{name} không đọc lại được, nên không ghi thêm gì cho anh ta.
+outcome_axis_off_technology	Việc chia sẻ công nghệ bị tắt trong phần còn lại của phiên này, vì một lần ghi không xác nhận được. Hãy đọc các dòng trên, rồi khởi động lại trò chơi để thử lại.
+outcome_axis_off_experience	Việc chia sẻ kinh nghiệm và cấp độ bị tắt trong phần còn lại của phiên này, vì một lần ghi không xác nhận được. Hãy đọc các dòng trên, rồi khởi động lại trò chơi để thử lại.

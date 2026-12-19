@@ -1,0 +1,38 @@
+key	ko
+number_group	,
+plan_dry_run	드라이런: 한 번의 처리에서 수행될 내용입니다.
+plan_live	이번 처리를 적용합니다.
+plan_header	길드 {guild}: {members}명 중 {online}명 접속 중.
+plan_header_unnamed	길드: {members}명 중 {online}명 접속 중.
+plan_offline	오프라인이라 기록하지 않는 구성원 {count}명: {names}.
+plan_skipped_small	아무것도 공유하지 않습니다: 접속 중인 {online}명은 minimumGuildSize보다 적습니다.
+plan_skipped_nothing	아무것도 공유하지 않습니다: 기술, 레벨, 경험치가 모두 꺼져 있습니다.
+plan_member	{name} (레벨 {level}): {summary}
+plan_member_nothing	지급할 것이 없음
+plan_exp_catch_up	레벨 {level}에 도달하기 위한 경험치 {amount}
+plan_exp_share_mirror	다른 구성원이 얻은 것에서 공유되는 경험치 {amount}
+plan_exp_share_split	공동 분배에서 나온 경험치 {amount}
+plan_exp_capped_pass	maxExpPerPass에 의해 {amount}로 제한됨
+plan_exp_capped_ceiling	레벨 100 상한에 의해 {amount}로 제한됨
+plan_tech	기술 해금 {count}개: {names}
+plan_tech_more	외 {count}개
+plan_blocked	{name}이(가) 기다리는 것: {summary}
+blocked_level	{technology}에는 레벨 {level}이 필요합니다
+blocked_prerequisite	{technology}에는 {other}이(가) 먼저 필요합니다
+blocked_tower_boss	{technology}에는 타워 보스 {boss}가 필요하며, 각 구성원이 직접 처치해야 합니다
+blocked_research	{technology}에는 길드 연구소 연구 {research}가 필요합니다
+blocked_refused	{technology}은(는) 현재 게임이 거부합니다. 기술 포인트 부족일 가능성이 큽니다
+plan_totals	이번 처리: 구성원 {members}명에게 경험치 {experience}, 기술 해금 {technology}개.
+plan_dry_run_footer	위 내용은 기록되지 않았습니다. 적용하려면 settings.lua에서 dryRun = "off"로 설정하세요.
+outcome_header	실제로 바뀐 내용:
+outcome_member	{name}이(가) {summary}을(를) 받았습니다.
+outcome_experience	경험치 {amount}, 현재 레벨 {level}
+outcome_technology	기술 해금 {count}개: {names}
+outcome_none	이번 처리에서는 아무것도 기록하지 않았습니다.
+outcome_left	{name}이(가) 길드를 떠났습니다. 받은 것은 돌려받지 않습니다: 게임은 모드에 해금을 제거하거나 경험치를 빼는 방법을 주지 않습니다.
+outcome_refused_offline	{name}이(가) 지급 전에 접속을 종료해 아무것도 기록하지 않았습니다.
+outcome_refused_already_held	{name}은(는) 이미 가지고 있어 아무것도 기록하지 않았습니다.
+outcome_refused_left	{name}은(는) 더 이상 길드 명단에 없어 아무것도 기록하지 않았습니다.
+outcome_refused_unreadable	{name}을(를) 다시 읽을 수 없어 더 이상 기록하지 않았습니다.
+outcome_axis_off_technology	기록을 확인할 수 없어 이번 세션의 남은 동안 기술 공유를 끕니다. 위 내용을 읽은 뒤 게임을 다시 시작해 재시도하세요.
+outcome_axis_off_experience	기록을 확인할 수 없어 이번 세션의 남은 동안 경험치와 레벨 공유를 끕니다. 위 내용을 읽은 뒤 게임을 다시 시작해 재시도하세요.

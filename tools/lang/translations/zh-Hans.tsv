@@ -1,0 +1,38 @@
+key	zh-Hans
+number_group	,
+plan_dry_run	试运行：这是一次处理会做的事。
+plan_live	正在应用本次处理。
+plan_header	公会 {guild}：{members} 名成员中有 {online} 名在线。
+plan_header_unnamed	公会：{members} 名成员中有 {online} 名在线。
+plan_offline	{count} 名成员离线，绝不会被写入：{names}。
+plan_skipped_small	没有共享任何内容：在线 {online} 名成员低于 minimumGuildSize。
+plan_skipped_nothing	没有共享任何内容：科技、等级和经验均已关闭。
+plan_member	{name}（等级 {level}）：{summary}
+plan_member_nothing	没有可发放的内容
+plan_exp_catch_up	达到等级 {level} 还需 {amount} 经验
+plan_exp_share_mirror	从其他成员所得中共享的 {amount} 经验
+plan_exp_share_split	来自共同分配的 {amount} 经验
+plan_exp_capped_pass	受 maxExpPerPass 限制为 {amount}
+plan_exp_capped_ceiling	受等级 100 上限限制为 {amount}
+plan_tech	{count} 项科技解锁：{names}
+plan_tech_more	以及另外 {count} 项
+plan_blocked	{name} 仍在等待：{summary}
+blocked_level	{technology} 需要等级 {level}
+blocked_prerequisite	{technology} 需要先解锁 {other}
+blocked_tower_boss	{technology} 需要击败塔楼首领 {boss}，每位成员都必须自己击败
+blocked_research	{technology} 需要公会实验室研究 {research}
+blocked_refused	{technology} 目前被游戏拒绝，很可能是因为科技点不足
+plan_totals	本次处理：为 {members} 名成员提供 {experience} 经验和 {technology} 项科技解锁。
+plan_dry_run_footer	以上内容均未写入。在 settings.lua 中将 dryRun 设为 "off" 即可应用。
+outcome_header	实际发生的变化：
+outcome_member	{name} 获得了 {summary}。
+outcome_experience	{amount} 经验，现在是等级 {level}
+outcome_technology	{count} 项科技解锁：{names}
+outcome_none	本次处理没有写入任何内容。
+outcome_left	{name} 离开了公会。已经得到的不会被收回：游戏没有给模组任何移除解锁或扣除经验的办法。
+outcome_refused_offline	{name} 在发放到达之前下线了，因此没有向他写入任何内容。
+outcome_refused_already_held	{name} 已经拥有了，因此没有写入任何内容。
+outcome_refused_left	{name} 已不在公会名单上，因此没有向他写入任何内容。
+outcome_refused_unreadable	{name} 无法回读，因此没有再向他写入任何内容。
+outcome_axis_off_technology	由于一次写入无法确认，本次游戏进程的剩余时间内关闭科技共享。请阅读上面的内容，然后重启游戏再试。
+outcome_axis_off_experience	由于一次写入无法确认，本次游戏进程的剩余时间内关闭经验与等级共享。请阅读上面的内容，然后重启游戏再试。

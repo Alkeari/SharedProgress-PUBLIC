@@ -1,0 +1,38 @@
+key	id
+number_group	.
+plan_dry_run	Uji coba: inilah yang akan dilakukan satu putaran.
+plan_live	Menerapkan putaran ini.
+plan_header	Guild {guild}: {online} dari {members} anggota sedang daring.
+plan_header_unnamed	Guild: {online} dari {members} anggota sedang daring.
+plan_offline	{count} anggota luring dan tidak pernah ditulisi: {names}.
+plan_skipped_small	Tidak ada yang dibagikan: {online} anggota daring lebih sedikit dari minimumGuildSize.
+plan_skipped_nothing	Tidak ada yang dibagikan: teknologi, level, dan pengalaman semuanya mati.
+plan_member	{name} (level {level}): {summary}
+plan_member_nothing	tidak ada yang diberikan
+plan_exp_catch_up	{amount} pengalaman untuk mencapai level {level}
+plan_exp_share_mirror	{amount} pengalaman dari yang didapat anggota lain
+plan_exp_share_split	{amount} pengalaman dari bagian bersama
+plan_exp_capped_pass	dibatasi ke {amount} oleh maxExpPerPass
+plan_exp_capped_ceiling	dibatasi ke {amount} oleh batas level 100
+plan_tech	{count} teknologi terbuka: {names}
+plan_tech_more	dan {count} lagi
+plan_blocked	{name} masih menunggu: {summary}
+blocked_level	{technology} butuh level {level}
+blocked_prerequisite	{technology} butuh {other} lebih dulu
+blocked_tower_boss	{technology} butuh bos menara {boss}, yang harus dikalahkan sendiri oleh tiap anggota
+blocked_research	{technology} butuh riset lab guild {research}
+blocked_refused	{technology} ditolak game untuk saat ini, kemungkinan besar karena poin teknologi
+plan_totals	Putaran ini: {experience} pengalaman dan {technology} teknologi terbuka untuk {members} anggota.
+plan_dry_run_footer	Tidak ada yang ditulis di atas. Atur dryRun = "off" di settings.lua agar diterapkan.
+outcome_header	Yang benar-benar berubah:
+outcome_member	{name} menerima {summary}.
+outcome_experience	{amount} pengalaman, dan sekarang level {level}
+outcome_technology	{count} teknologi terbuka: {names}
+outcome_none	Tidak ada yang ditulis pada putaran ini.
+outcome_left	{name} keluar dari guild. Tidak ada yang diambil kembali: game tidak memberi mod cara apa pun untuk menghapus teknologi terbuka atau mengurangi pengalaman.
+outcome_refused_offline	{name} keluar sebelum pemberian sampai kepadanya, jadi tidak ada yang ditulis untuknya.
+outcome_refused_already_held	{name} sudah memilikinya, jadi tidak ada yang ditulis.
+outcome_refused_left	{name} tidak lagi ada di daftar guild, jadi tidak ada yang ditulis untuknya.
+outcome_refused_unreadable	{name} tidak bisa dibaca ulang, jadi tidak ada lagi yang ditulis untuknya.
+outcome_axis_off_technology	Berbagi teknologi dimatikan untuk sisa sesi ini, karena satu penulisan tidak bisa dipastikan. Baca baris di atas, lalu mulai ulang game untuk mencoba lagi.
+outcome_axis_off_experience	Berbagi pengalaman dan level dimatikan untuk sisa sesi ini, karena satu penulisan tidak bisa dipastikan. Baca baris di atas, lalu mulai ulang game untuk mencoba lagi.

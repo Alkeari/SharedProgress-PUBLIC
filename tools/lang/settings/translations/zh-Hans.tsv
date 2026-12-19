@@ -1,0 +1,29 @@
+key	zh-Hans
+title	Shared Progress 设置
+header_edit	编辑数值并保存。游戏运行期间，模组会重新读取此文件，并在下一次处理时应用更改；无需重启。无论是在文本编辑器中修改，还是在游戏内设置界面中修改，效果都相同。错误数值不会导致模组故障：它会为该项保留默认值，并记录一行指出错误的日志。如果文件无法解析（例如文件只保存了一部分或缺少逗号），当前生效的所有设置都会原样保留。更新模组会用默认值重新安装此文件；请重新应用你的修改。只要此文件仍与随模组提供时完全一致，模组就会在首次加载世界时将其替换为对应游戏语言的副本，此操作只进行一次。编辑后，此文件不会再被改动。
+header_ucm	如果你也使用 Universal Config Manager 模组，可以在游戏内的 选项, Mod Configs 中更改此文件里的所有设置。Shared Progress 不需要 Universal Config Manager，以后也不会需要；此文件是唯一的设置依据。
+where_heading	运行位置，以及它能撤销和不能撤销的内容
+where_authority	Shared Progress 只在拥有世界权限的一端运行：单人游戏时是你自己的游戏，合作游戏时是主机的游戏，或者专用服务器。客户端完全不会运行此模组，也不会读取此文件，因此主机或服务器上的此文件决定所有人的设置。
+where_oneway	此模组所做的一切都是单向的。Palworld 没有提供任何方法让模组移除科技解锁或扣除经验，因此成员获得其中任何一项后都会一直保留。离开公会不会收回，关闭设置也不会。这就是 dryRun 初始为 on 的原因。请先保持 on 玩一次游戏，先查看 UE4SS.log 中的 [SharedProgress] 行，再做决定。
+section_shared	共享内容
+about_shareTechnology	公会已解锁的科技会汇总后提供给每位成员。每位成员是否能获得某项科技，仍由游戏决定，规则与科技界面完全相同：等级、前置科技、塔楼首领和公会实验室研究仍然是条件，所需点数也照常计算。尚未满足条件的成员会暂时无法获得该科技，直到后续处理。
+options	选项
+desc_shareTechnology	将公会已解锁的科技汇总后共享。任何人都不会失去科技。
+about_shareLevel	Palworld 不会存储等级，而是根据经验计算等级。因此，“共享等级”只能表示一次性为低于公会最高等级的成员补足所缺经验，绝不会降低任何人的等级。
+desc_shareLevel	将低于公会最高等级的成员提升至该等级；off 会让每位成员保持原等级。
+about_shareExperience_mirror	mirror: 任一成员获得的经验，其他所有成员也会获得，因此公会的总经验会乘以成员人数。
+about_shareExperience_split	split: 将此时间段内获得的经验汇总并平均分配，因此公会总经验不变，进度快的玩家会带动进度慢的玩家。
+about_shareExperience_own	两种模式下，玩家都不会再次收到自己获得的经验。
+desc_shareExperience	将获得的经验分给其他成员的方式：mirror 会把任一成员获得的经验发给所有人，split 会汇总后平均分配，off 则不共享。
+section_amount	数量与速度
+desc_experienceShareRate	实际发放的共享经验比例；50 表示减半，0 与 off 相同。
+desc_levelCatchUpCeiling	追赶等级可以提升到的最高等级；0 表示跟随公会最高等级，100 则无论如何都是游戏最高等级。
+desc_maxExpPerPass	单次处理中单个成员可获得的最大经验；0 表示取消上限，让追赶经验一次到账。
+desc_syncIntervalSeconds	两次处理之间的秒数。间隔越长，对繁忙服务器越温和，新成员追赶所需时间也越长。
+desc_minimumGuildSize	开始共享所需的公会成员人数；设为 2 可让单人玩家不受影响。
+section_safety	安全与诊断
+about_dryRun	on 时，模组会执行除写入以外的所有操作：读取公会，准确计算每位成员会获得什么，并将计划输出到 UE4SS.log。任何人的存档都不会收到更改。关闭前请先查看几次处理结果，因为此模组写入的内容无法撤销。
+desc_dryRun	记录模组将要做出的每项更改，但不实际执行；on 是安全查看模组会如何影响存档的方式。
+about_checkForUpdates	每次启动游戏时，模组会向 alkeari.com 查询最新发布的版本；仅当存在更新版本时，才会在游戏内屏幕日志中通知你。除查询请求本身外，不会发送任何内容。在游戏过程中关闭此项会取消尚未显示的通知；开启后会在下次启动游戏时生效。
+desc_checkForUpdates	是否在此模组发布新版本时通知你。
+desc_logging	此模组写入 UE4SS 日志的详细程度；quiet 仍会保留加载信息、警告和问题。

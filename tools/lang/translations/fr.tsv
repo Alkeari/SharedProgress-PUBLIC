@@ -1,0 +1,38 @@
+key	fr
+number_group	 
+plan_dry_run	Simulation : voici ce que ferait un passage.
+plan_live	Application de ce passage.
+plan_header	Guilde {guild} : {online} membre(s) connecté(s) sur {members}.
+plan_header_unnamed	Guilde : {online} membre(s) connecté(s) sur {members}.
+plan_offline	{count} membre(s) hors ligne, jamais modifié(s) : {names}.
+plan_skipped_small	Rien n'est partagé : {online} membre(s) connecté(s), c'est moins que minimumGuildSize.
+plan_skipped_nothing	Rien n'est partagé : technologie, niveau et expérience sont tous désactivés.
+plan_member	{name} (niveau {level}) : {summary}
+plan_member_nothing	rien à accorder
+plan_exp_catch_up	{amount} d'expérience pour atteindre le niveau {level}
+plan_exp_share_mirror	{amount} d'expérience partagée de ce que les autres ont gagné
+plan_exp_share_split	{amount} d'expérience venant du partage commun
+plan_exp_capped_pass	limité à {amount} par maxExpPerPass
+plan_exp_capped_ceiling	limité à {amount} par le plafond du niveau 100
+plan_tech	{count} technologie(s) débloquée(s) : {names}
+plan_tech_more	et {count} de plus
+plan_blocked	{name} attend encore : {summary}
+blocked_level	{technology} demande le niveau {level}
+blocked_prerequisite	{technology} demande d'abord {other}
+blocked_tower_boss	{technology} demande le boss de tour {boss}, que chaque membre doit vaincre lui-même
+blocked_research	{technology} demande la recherche de laboratoire de guilde {research}
+blocked_refused	{technology} est refusée par le jeu pour l'instant, très probablement par manque de points de technologie
+plan_totals	Ce passage : {experience} d'expérience et {technology} technologie(s) débloquée(s) pour {members} membre(s).
+plan_dry_run_footer	Rien de tout cela n'a été écrit. Mettez dryRun = "off" dans settings.lua pour l'appliquer.
+outcome_header	Ce qui a réellement changé :
+outcome_member	{name} a reçu {summary}.
+outcome_experience	{amount} d'expérience, et il est maintenant niveau {level}
+outcome_technology	{count} technologie(s) débloquée(s) : {names}
+outcome_none	Rien n'a été écrit lors de ce passage.
+outcome_left	{name} a quitté la guilde. Rien de ce qu'il a reçu ne lui est repris : le jeu ne donne à un mod aucun moyen de retirer un déblocage ou de soustraire de l'expérience.
+outcome_refused_offline	{name} s'est déconnecté avant que l'attribution ne l'atteigne, donc rien ne lui a été écrit.
+outcome_refused_already_held	{name} l'avait déjà, donc rien n'a été écrit.
+outcome_refused_left	{name} ne figure plus sur la liste de la guilde, donc rien ne lui a été écrit.
+outcome_refused_unreadable	{name} n'a pas pu être relu, donc rien de plus ne lui a été écrit.
+outcome_axis_off_technology	Le partage de technologie est désactivé pour le reste de cette session, car une écriture n'a pas pu être confirmée. Lisez les lignes ci-dessus, puis relancez le jeu pour réessayer.
+outcome_axis_off_experience	Le partage d'expérience et de niveau est désactivé pour le reste de cette session, car une écriture n'a pas pu être confirmée. Lisez les lignes ci-dessus, puis relancez le jeu pour réessayer.
